@@ -16,7 +16,7 @@
     * Google: английский
 
 ## Сделано на 16 декабря
- * [Topic Modeling](https://docs.google.com/spreadsheets/d/1Jjz8dpVuxLHHF6dt9EWO_CmL3Z6AYY1nGVNB95am7rA/edit?usp=sharing)
+ * [Topic Modeling](https://docs.google.com/spreadsheets/d/1Jjz8dpVuxLHHF6dt9EWO_CmL3Z6AYY1nGVNB95am7rA/edit?usp=sharing) ([алгоритм](https://github.com/dhhse/IceForm/blob/master/stats/Flow_16_12.png))
 
 
 ### Делаем к следующему отчету (16/18 декабря)
