@@ -15,6 +15,10 @@
     * Yandex: английский, шведский
     * Google: английский
 
+## Сделано на 16 декабря
+    * [Topic modeling](https://docs.google.com/spreadsheets/d/1Jjz8dpVuxLHHF6dt9EWO_CmL3Z6AYY1nGVNB95am7rA/edit?usp=sharing)
+
+
 
 ### Делаем к следующему отчету (16/18 декабря)
 * Конструкции закрытого класса (Настя): 
@@ -22,7 +26,7 @@
     * Перевод
     * Контекстный анализ:
         * tf-idf 
-        * topic modeling
+        * topic modeling - 
     * Применение коллокационного метода
     * Повторение пунктов 1-3
     * Сравнение результатов
