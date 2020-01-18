@@ -19,7 +19,8 @@
  * [Topic Modeling](https://docs.google.com/spreadsheets/d/1Jjz8dpVuxLHHF6dt9EWO_CmL3Z6AYY1nGVNB95am7rA/edit?usp=sharing) ([алгоритм](https://github.com/dhhse/IceForm/blob/master/stats/Flow_16_12.png))
 
 
-### Делаем к следующему отчету (16/18 декабря)
+
+### Делаем к следующему отчету
 * Конструкции закрытого класса (Настя): 
     * Глоссирование   **+**
     * Перевод      **+**
@@ -35,6 +36,11 @@
 * Парсим переводы с помощью существующих UDPipe-моделей 
 * Выравниваем пословно с помощью fast-align или более сложных инструментовна
 * Думаем над метрикой выравнивания деревьев разбора
+
+## Сделано на 20 января
+ * [Compound splitter]([алгоритм](https://github.com/dhhse/IceForm/blob/master/stats/Flow_20_01.png))
+ * Начата разработка над алгоритмом по сортировки списока ngram 
+
 
 ### Дальнейшие вехи (крупно) 
 
